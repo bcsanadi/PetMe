@@ -60,6 +60,7 @@ function googleTranslateElementInit() {
   );
 }
 
+
 var imageIndex = 0;
 var imagesArray = [
   "url('./Assets/Images/main-heading-body-bg.jpg') center",
