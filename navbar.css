@@ -95,6 +95,10 @@
 
 #logo{
   transition: 0.3s ease;
+  /* Keep logo a fixed width so that google translate doesn't resize it */
+  width: 300px;
+  min-width: 300px;
+  flex-shrink: 0;
 }
 
 #logo:hover{
@@ -117,8 +121,9 @@
 
 /* make the header sticky on scroll */
 #header {
-	position: fixed;
-	top: 0;
+  /* Make position sticky rather than fixed to give space for google translate banner */
+	position: sticky;
+  top: 0;
 	transition: 0.25s;
 	width: 100%;
 	z-index: 100;
@@ -137,8 +142,8 @@
   height: fit-content;
 }
 
-.goog-logo-link,.goog-te-gadget span,.goog-te-banner-frame,#goog-gt-tt, .goog-te-balloon-frame,div#goog-gt-{
-  display: none!important;
+.goog-logo-link,.goog-te-gadget span,.goog-te-banner-frame,#goog-gt-tt,.goog-te-balloon-frame,div#goog-gt-{
+  display: none !important;
 }
 
 .goog-te-gadget {
